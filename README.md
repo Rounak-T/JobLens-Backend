@@ -137,6 +137,3 @@ Dataset: [Kaggle Resume Dataset](https://www.kaggle.com/datasets/gauravduttakiit
 
 ---
 
-## Author
-
-**Rounak T** — 3rd Year AI & Data Science Student, Savitribai Phule Pune University
